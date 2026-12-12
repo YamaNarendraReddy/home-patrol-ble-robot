@@ -1,0 +1,9 @@
+std_msgs/Header header
+string device_id
+uint8 spo2_percent
+uint16 heart_rate_bpm
+uint16 systolic_mmhg
+uint16 diastolic_mmhg
+float32 battery_percent
+bool alert_triggered
+string alert_reason

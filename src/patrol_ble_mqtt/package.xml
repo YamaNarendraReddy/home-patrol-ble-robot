@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>patrol_ble_mqtt</name>
+  <version>0.1.0</version>
+  <description>BLE GATT health telemetry (SpO2/BP) to MQTT and ROS 2 bridge</description>
+  <maintainer email="yamanarendrareddy@example.com">Yama Narendra Reddy</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <exec_depend>patrol_msgs</exec_depend>
+
+  <test_depend>ament_pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

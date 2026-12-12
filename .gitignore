@@ -1,0 +1,13 @@
+# ROS 2 colcon build artifacts (rebuild with: colcon build --symlink-install)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# PlatformIO (ESP32 firmware)
+.pio/

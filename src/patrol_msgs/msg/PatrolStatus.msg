@@ -1,0 +1,5 @@
+std_msgs/Header header
+string state
+uint32 current_waypoint_idx
+uint32 total_waypoints
+float32 distance_traveled_m

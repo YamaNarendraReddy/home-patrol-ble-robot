@@ -1,0 +1,8 @@
+std_msgs/Header header
+float32 min_range_m
+float32 ultrasonic_range_m
+float32 tof_min_range_m
+float32 bearing_rad
+bool obstacle_detected
+bool emergency_stop
+uint8 source_mask

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot name="home_patrol_robot">
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <cylinder radius="0.16" length="0.14"/>
+      </geometry>
+    </visual>
+  </link>
+
+  <link name="tof_link"/>
+  <joint name="base_to_tof" type="fixed">
+    <parent link="base_link"/>
+    <child link="tof_link"/>
+    <origin xyz="0.10 0.0 0.12" rpy="0.0 0.0 0.0"/>
+  </joint>
+
+  <link name="ultrasonic_link"/>
+  <joint name="base_to_ultrasonic" type="fixed">
+    <parent link="base_link"/>
+    <child link="ultrasonic_link"/>
+    <origin xyz="0.12 0.0 0.06" rpy="0.0 0.0 0.0"/>
+  </joint>
+
+  <link name="camera_link"/>
+  <joint name="base_to_camera" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.08 0.0 0.18" rpy="0.0 0.0 0.0"/>
+  </joint>
+</robot>
